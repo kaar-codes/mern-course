@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .box-container {
+            max-width: 325px;
+            aspect-ratio: 1;
+            border: 1px solid black;
+            position: relative;
+        }
+
+        .red,.green,.blue {
+            font-size: 32px;
+            position: absolute;
+        }
+
+        .red {
+            background-color: red;
+        }
+
+        .green {
+            background-color: green;
+            bottom: 0;
+        }
+
+        .blue {
+            background-color: blue;
+            bottom: 0;
+            right: 0;
+        }
+
+        .ib {
+            display: inline-block;
+            margin: 2em;
+            width: 300px;
+            padding: 100px;
+            background-color: RED;
+        }
+    </style>
+</head>
+<body>
+    <div class="box-container">
+        <div class="red">RED</div>
+        <div class="green">GREEN</div>
+        <div class="blue">BLUE</div>
+    </div>
+
+    <div class="ib">
+        INLINE
+    </div>
+    <div class="ib">
+        BLOCK
+    </div>
+    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Amet, dicta!
+</body>
+</html>

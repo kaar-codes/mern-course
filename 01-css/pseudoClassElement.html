@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      html {
+        font-family: "Arial";
+      }
+
+      .box {
+        background-color: red;
+        padding: 2em;
+        box-sizing: border-box;
+        max-width: 340px;
+        position: relative;
+        margin-bottom: 1em;
+      }
+
+      a:any-link {
+        color: red;
+      }
+
+      a:active {
+        color: yellow;
+      }
+
+      .box:has(h1) {
+        background-color: blue;
+      }
+
+      :heading {
+        color: green;
+      }
+
+      .box:target {
+        background-color: yellow;
+      }
+
+      .box:hover::after {
+        opacity: 1;
+      }
+
+      .box:active::after {
+        transform: scale(2);
+      }
+
+      .box::after {
+        content: url("./ico-play.svg");
+        /* border: 24px solid black; */
+        border: 6px solid white;
+        background-color: white;
+        border-radius: 100rem;
+
+        position: absolute;
+        top: 50%;
+        right: 50%;
+        transform: translateY(-50%) translateX(-50%);
+        opacity: 0;
+      }
+
+      p::first-letter {
+        color: red;
+      }
+
+      li::marker {
+        color: red;
+        content: url("./ico-play.svg");
+      }
+    </style>
+  </head>
+  <body>
+    <a href="https://www.google.com">Google</a>
+    <a href="#box_1">BOX 1</a>
+    <a href="#box_2">BOX 2</a>
+
+    <div class="box" id="box_1">
+      <!-- BEFORE -->
+      <h1>Hello and Welcome Everyone</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi, vel!
+      </p>
+      <!-- AFTER -->
+    </div>
+
+    <div class="box" id="box_2">
+      <h1>Hey There</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellendus,
+        facilis!
+      </p>
+    </div>
+
+    <ul>
+      <li>ITEM 1</li>
+      <li>ITEM 1</li>
+      <li>ITEM 1</li>
+    </ul>
+  </body>
+</html>

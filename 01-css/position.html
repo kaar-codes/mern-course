@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Position in CSS</title>
+    <!-- <style>
+      .container {
+        color: white;
+        background-color: black;
+        position: relative;
+      }
+      .box {
+        display: inline-block;
+        /* aspect-ratio: 1; */
+        padding: 8px 16px;
+      }
+
+      .box-red {
+        background-color: red;
+        position: absolute;
+        right: 0;
+        transform: translateY(-50%);
+      }
+      .box-green {
+        background-color: green;
+      }
+      .box-blue {
+        background-color: blue;
+      }
+
+      .cta {
+        all: unset;
+        padding: 0.5em 1em;
+        background: white;
+        color: black;
+        border: 1px solid black;
+        border-radius: 100px;
+        transform: translateY(50%) translateX(-50%);
+        position: relative;
+        left: 50%;
+      }
+    </style> -->
+    <style>
+      .price-card {
+        background-color: black;
+        padding: 1em;
+        color: white;
+        position: relative;
+      }
+
+      .tag {
+        background-color: red;
+        padding: 0.5em 1em;
+        position: absolute;
+        right: 0;
+        top: 0;
+        transform: translateY(-50%);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- <div class="container">
+      <div class="box box-red">NEW ARRIVAL</div>
+      <h1>Lorem ipsum dolor sit amet.</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet, modi?
+      </p>
+      <button class="cta">Get Started</button>
+    </div> -->
+
+    <div class="price-card">
+      <span class="tag">10% discount</span>
+      <h1>$100.00</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet, modi?
+      </p>
+      <button class="cta">Enroll</button>
+    </div>
+  </body>
+</html>

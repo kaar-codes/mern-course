@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pig Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="root">
+      <div id="game_container" class="game-container">
+        <!-- Player Stats -->
+        <div class="player-stats">
+          <h1 class="base-heading">
+            Current Player: <span class="player-profile">Player 1</span>
+          </h1>
+          <p class="current-score">
+            SCORE: <span class="score-value">000</span>
+          </p>
+        </div>
+
+        <!-- Dice Container -->
+        <div class="dice-container">
+          <img src="./media/dice-1.png" alt="dice" class="dice-image" />
+          <div class="controllers">
+            <button class="btn btn-roll">roll dice</button>
+            <button class="btn btn-hold">hold</button>
+          </div>
+        </div>
+
+        <!-- Players 1 -->
+        <div class="player player-1">
+          <h3 class="player-name">Player - 1</h3>
+          <div class="stats">
+            <p>Current Score: <span class="score">000</span></p>
+            <p>Total: <span class="total">000</span></p>
+          </div>
+        </div>
+
+        <!-- Players 2 -->
+        <div class="player player-2">
+          <h3 class="player-name">Player - 2</h3>
+          <div class="stats">
+            <p>Current Score: <span class="score">000</span></p>
+            <p>Total: <span class="total">000</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

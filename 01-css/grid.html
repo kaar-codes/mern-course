@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: unset;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+      }
+      .main-container {
+        background-color: black;
+        font-size: 16px;
+      }
+      .container {
+        display: grid;
+        line-height: 1;
+        grid-template-columns: 100px 100px 100px 100px;
+        grid-template-areas:
+          "header header header header"
+          "main main main sidebar"
+          "footer footer footer footer";
+        gap: 12px;
+      }
+
+      .item-1 {
+        grid-area: header;
+      }
+
+      .item-2 {
+        grid-area: main;
+      }
+
+      .item-3 {
+        grid-area: footer;
+      }
+
+      .item-4 {
+        grid-area: sidebar;
+      }
+
+      .item {
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="container">
+        <div class="item item-1">1</div>
+        <div class="item item-2">2</div>
+        <div class="item item-3">3</div>
+        <div class="item item-4">4</div>
+      </div>
+    </div>
+  </body>
+</html>
