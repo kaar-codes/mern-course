@@ -14,3 +14,8 @@ const subjects: subjectDetails = {
   CHEMISTRY: { code: 333, total: 200 },
   PHYSICS: { code: 444, total: 200 },
 };
+
+const nameVar: { serial: number } = { serial: 100 };
+console.log(typeof nameVar, nameVar);
+
+console.log(123 > 2);
