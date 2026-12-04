@@ -1,0 +1,17 @@
+*,
+*::after,
+*::before {
+  margin: unset;
+  padding: unset;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+:root {
+  --white: #fff;
+  --black: #000;
+}
