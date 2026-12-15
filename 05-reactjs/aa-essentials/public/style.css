@@ -1,0 +1,23 @@
+*,
+*::after,
+*::before {
+  margin: unset;
+  padding: unset;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #000000;
+  --secondary: #6b7280;
+  --tertiary: #9ca3af;
+  --background: #f9fafb;
+  --card: #fff;
+  --break: #f3f4f6;
+  --border: #e5e7eb;
+}
+
+html {
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  background-color: var(--background);
+}
