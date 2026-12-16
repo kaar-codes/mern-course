@@ -1,0 +1,26 @@
+[
+  {
+    "productName": "Biriyani",
+    "ingredients": ["Rice", "Mutton", "Tomatoes", "Spices", "Onions"],
+    "isNonVeg": false,
+    "price": "₹. 100"
+  },
+  {
+    "productName": "Curd Rice",
+    "ingredients": ["Rice", "Curd", "Fruits"],
+    "isNonVeg": false,
+    "price": "₹. 100"
+  },
+  {
+    "productName": "Tamarind Rice",
+    "ingredients": ["Rice", "Tamarind", "Peanuts"],
+    "isNonVeg": false,
+    "price": "₹. 30"
+  },
+  {
+    "productName": "Bringe Rice",
+    "ingredients": ["Rice", "Veggies", "Bread", "Mint", "Tomatoes"],
+    "isNonVeg": false,
+    "price": "₹. 40"
+  }
+]
